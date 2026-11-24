@@ -22,14 +22,19 @@ export default class CheckPageSkuStep extends BaseStep {
       throw new FatalError('SKU or normalizedSku are not defined in context');
     }
 
-    const { page } = ctx;
+    const { page, input } = ctx;
     const stepConfig = ctx.stepParams?.get(CheckPageSkuStep) as {
       pageSkuSelector: string;
       formattedSku: string;
+      checkUrlPage: boolean;
     };
 
     const pageSkuSelector = stepConfig?.pageSkuSelector;
     const formattedSku = stepConfig?.formattedSku;
+    const checkUrlPage = stepConfig?.checkUrlPage ?? false;
+    let isSkuPresent = false;
+    let text: string | null = null;
+    let sku = '';
 
     if (!pageSkuSelector) {
       throw new FatalError('pageSkuSelector is not configured in stepParams');
@@ -47,22 +52,26 @@ export default class CheckPageSkuStep extends BaseStep {
       },
     });
 
-    const pageSku = page.locator(pageSkuSelector);
-    await pageSku.waitFor({ state: 'attached', timeout: config.asyncRetry.maxDelay });
-    // await pageSku.scrollIntoViewIfNeeded();
-    const text = await pageSku.textContent();
-    let sku = '';
-
-    // если sku на странице представлено в оригинальном виде. Как здесь на пример https://viking-europe.com/bielizna-damska-viking-etna-2-0-lady-pants-bamboo-czarno-fioletowa-500-27-6048-0948/
-    if (formattedSku) {
-      sku = formattedSku;
+    if (checkUrlPage) {
+      const currentUrl = new URL(page.url());
+      isSkuPresent = currentUrl.href.includes(input.normalizedSku ?? '');
     } else {
-      sku = ctx.input.normalizedSku;
+      const pageSku = page.locator(pageSkuSelector);
+      await pageSku.waitFor({ state: 'attached', timeout: config.asyncRetry.maxDelay });
+      // await pageSku.scrollIntoViewIfNeeded();
+      text = await pageSku.textContent();
+
+      // если sku на странице представлено в оригинальном виде. Как здесь на пример https://viking-europe.com/bielizna-damska-viking-etna-2-0-lady-pants-bamboo-czarno-fioletowa-500-27-6048-0948/
+      if (formattedSku) {
+        sku = formattedSku;
+      } else {
+        sku = ctx.input.normalizedSku;
+      }
     }
 
     try {
-      if (!text?.toLowerCase().includes(sku.toLowerCase())) {
-        throw new FatalError(`SKU mismatch. Expected: ${sku}, found: ${text}`);
+      if (!text?.toLowerCase().includes(sku.toLowerCase()) || (checkUrlPage && !isSkuPresent)) {
+        throw new FatalError(`SKU mismatch. Expected: ${input.sku}, found: ${text}`);
       }
     } catch (e) {
       ctx.control.stop = true;

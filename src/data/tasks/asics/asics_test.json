@@ -1,0 +1,419 @@
+{
+  "generated_at": "2026-04-06_16-22",
+  "task": {
+    "193": {
+      "brand_id": "193",
+      "brand_name": "Asics",
+      "metadata": {
+        "target_website": "https://www.asics.com/gb/en-gb/search/?q={{sku_prod}}"
+      },
+      "products": [
+        {
+          "id_product": "57621",
+          "name_product": "Брюки 2031F329-001*AW27 ASICS (ч)",
+          "sku": "2031F329-001*AW27",
+          "attributes": {
+            "color": "чорн.",
+            "size": "L"
+          }
+        },
+        {
+          "id_product": "57621",
+          "name_product": "Брюки 2031F329-001*AW27 ASICS (ч)",
+          "sku": "2031F329-001*AW27",
+          "attributes": {
+            "color": "чорн.",
+            "size": "XL"
+          }
+        },
+        {
+          "id_product": "57622",
+          "name_product": "Брюки 2031F329-020*AW27 ASICS (ч)",
+          "sku": "2031F329-020*AW27",
+          "attributes": {
+            "color": "сір.",
+            "size": "L"
+          }
+        },
+        {
+          "id_product": "57622",
+          "name_product": "Брюки 2031F329-020*AW27 ASICS (ч)",
+          "sku": "2031F329-020*AW27",
+          "attributes": {
+            "color": "сір.",
+            "size": "M"
+          }
+        },
+        {
+          "id_product": "57622",
+          "name_product": "Брюки 2031F329-020*AW27 ASICS (ч)",
+          "sku": "2031F329-020*AW27",
+          "attributes": {
+            "color": "сір.",
+            "size": "S"
+          }
+        },
+        {
+          "id_product": "57622",
+          "name_product": "Брюки 2031F329-020*AW27 ASICS (ч)",
+          "sku": "2031F329-020*AW27",
+          "attributes": {
+            "color": "сір.",
+            "size": "XL"
+          }
+        },
+        {
+          "id_product": "57622",
+          "name_product": "Брюки 2031F329-020*AW27 ASICS (ч)",
+          "sku": "2031F329-020*AW27",
+          "attributes": {
+            "color": "сір.",
+            "size": "XXL"
+          }
+        },
+        {
+          "id_product": "57623",
+          "name_product": "Джемпер 2031F325-020*AW27 ASICS (ч)",
+          "sku": "2031F325-020*AW27",
+          "attributes": {
+            "color": "сір.",
+            "size": "L"
+          }
+        },
+        {
+          "id_product": "57623",
+          "name_product": "Джемпер 2031F325-020*AW27 ASICS (ч)",
+          "sku": "2031F325-020*AW27",
+          "attributes": {
+            "color": "сір.",
+            "size": "M"
+          }
+        },
+        {
+          "id_product": "57623",
+          "name_product": "Джемпер 2031F325-020*AW27 ASICS (ч)",
+          "sku": "2031F325-020*AW27",
+          "attributes": {
+            "color": "сір.",
+            "size": "S"
+          }
+        },
+        {
+          "id_product": "57623",
+          "name_product": "Джемпер 2031F325-020*AW27 ASICS (ч)",
+          "sku": "2031F325-020*AW27",
+          "attributes": {
+            "color": "сір.",
+            "size": "XL"
+          }
+        },
+        {
+          "id_product": "57623",
+          "name_product": "Джемпер 2031F325-020*AW27 ASICS (ч)",
+          "sku": "2031F325-020*AW27",
+          "attributes": {
+            "color": "сір.",
+            "size": "XXL"
+          }
+        },
+        {
+          "id_product": "57624",
+          "name_product": "Кросівки 1011C160-003*AW27 ASICS (ч)",
+          "sku": "1011C160-003*AW27",
+          "attributes": {
+            "color": "чорн.",
+            "size": "41.5"
+          }
+        },
+        {
+          "id_product": "57624",
+          "name_product": "Кросівки 1011C160-003*AW27 ASICS (ч)",
+          "sku": "1011C160-003*AW27",
+          "attributes": {
+            "color": "чорн.",
+            "size": "42"
+          }
+        },
+        {
+          "id_product": "57624",
+          "name_product": "Кросівки 1011C160-003*AW27 ASICS (ч)",
+          "sku": "1011C160-003*AW27",
+          "attributes": {
+            "color": "чорн.",
+            "size": "42.5"
+          }
+        },
+        {
+          "id_product": "57624",
+          "name_product": "Кросівки 1011C160-003*AW27 ASICS (ч)",
+          "sku": "1011C160-003*AW27",
+          "attributes": {
+            "color": "чорн.",
+            "size": "43,5"
+          }
+        },
+        {
+          "id_product": "57624",
+          "name_product": "Кросівки 1011C160-003*AW27 ASICS (ч)",
+          "sku": "1011C160-003*AW27",
+          "attributes": {
+            "color": "чорн.",
+            "size": "44"
+          }
+        },
+        {
+          "id_product": "57624",
+          "name_product": "Кросівки 1011C160-003*AW27 ASICS (ч)",
+          "sku": "1011C160-003*AW27",
+          "attributes": {
+            "color": "чорн.",
+            "size": "44.5"
+          }
+        },
+        {
+          "id_product": "57624",
+          "name_product": "Кросівки 1011C160-003*AW27 ASICS (ч)",
+          "sku": "1011C160-003*AW27",
+          "attributes": {
+            "color": "чорн.",
+            "size": "45"
+          }
+        },
+        {
+          "id_product": "57625",
+          "name_product": "Кросівки 1011C160-022*AW27 ASICS (ч)",
+          "sku": "1011C160-022*AW27",
+          "attributes": {
+            "color": "сір/син",
+            "size": "41.5"
+          }
+        },
+        {
+          "id_product": "57625",
+          "name_product": "Кросівки 1011C160-022*AW27 ASICS (ч)",
+          "sku": "1011C160-022*AW27",
+          "attributes": {
+            "color": "сір/син",
+            "size": "42"
+          }
+        },
+        {
+          "id_product": "57625",
+          "name_product": "Кросівки 1011C160-022*AW27 ASICS (ч)",
+          "sku": "1011C160-022*AW27",
+          "attributes": {
+            "color": "сір/син",
+            "size": "42.5"
+          }
+        },
+        {
+          "id_product": "57625",
+          "name_product": "Кросівки 1011C160-022*AW27 ASICS (ч)",
+          "sku": "1011C160-022*AW27",
+          "attributes": {
+            "color": "сір/син",
+            "size": "43.5"
+          }
+        },
+        {
+          "id_product": "57625",
+          "name_product": "Кросівки 1011C160-022*AW27 ASICS (ч)",
+          "sku": "1011C160-022*AW27",
+          "attributes": {
+            "color": "сір/син",
+            "size": "44"
+          }
+        },
+        {
+          "id_product": "57625",
+          "name_product": "Кросівки 1011C160-022*AW27 ASICS (ч)",
+          "sku": "1011C160-022*AW27",
+          "attributes": {
+            "color": "сір/син",
+            "size": "44.5"
+          }
+        },
+        {
+          "id_product": "57625",
+          "name_product": "Кросівки 1011C160-022*AW27 ASICS (ч)",
+          "sku": "1011C160-022*AW27",
+          "attributes": {
+            "color": "сір/син",
+            "size": "45"
+          }
+        },
+        {
+          "id_product": "57626",
+          "name_product": "Кросівки 1012B836-002*AW27 ASICS (ж)",
+          "sku": "1012B836-002*AW27",
+          "attributes": {
+            "color": "чорн/бiл",
+            "size": "36"
+          }
+        },
+        {
+          "id_product": "57626",
+          "name_product": "Кросівки 1012B836-002*AW27 ASICS (ж)",
+          "sku": "1012B836-002*AW27",
+          "attributes": {
+            "color": "чорн/бiл",
+            "size": "37"
+          }
+        },
+        {
+          "id_product": "57626",
+          "name_product": "Кросівки 1012B836-002*AW27 ASICS (ж)",
+          "sku": "1012B836-002*AW27",
+          "attributes": {
+            "color": "чорн/бiл",
+            "size": "37.5"
+          }
+        },
+        {
+          "id_product": "57626",
+          "name_product": "Кросівки 1012B836-002*AW27 ASICS (ж)",
+          "sku": "1012B836-002*AW27",
+          "attributes": {
+            "color": "чорн/бiл",
+            "size": "38"
+          }
+        },
+        {
+          "id_product": "57626",
+          "name_product": "Кросівки 1012B836-002*AW27 ASICS (ж)",
+          "sku": "1012B836-002*AW27",
+          "attributes": {
+            "color": "чорн/бiл",
+            "size": "39"
+          }
+        },
+        {
+          "id_product": "57626",
+          "name_product": "Кросівки 1012B836-002*AW27 ASICS (ж)",
+          "sku": "1012B836-002*AW27",
+          "attributes": {
+            "color": "чорн/бiл",
+            "size": "39.5"
+          }
+        },
+        {
+          "id_product": "57626",
+          "name_product": "Кросівки 1012B836-002*AW27 ASICS (ж)",
+          "sku": "1012B836-002*AW27",
+          "attributes": {
+            "color": "чорн/бiл",
+            "size": "40"
+          }
+        },
+        {
+          "id_product": "57627",
+          "name_product": "Кросівки 1012C013-020*AW27 ASICS (ж)",
+          "sku": "1012C013-020*AW27",
+          "attributes": {
+            "color": "сір.",
+            "size": "36"
+          }
+        },
+        {
+          "id_product": "57627",
+          "name_product": "Кросівки 1012C013-020*AW27 ASICS (ж)",
+          "sku": "1012C013-020*AW27",
+          "attributes": {
+            "color": "сір.",
+            "size": "37"
+          }
+        },
+        {
+          "id_product": "57627",
+          "name_product": "Кросівки 1012C013-020*AW27 ASICS (ж)",
+          "sku": "1012C013-020*AW27",
+          "attributes": {
+            "color": "сір.",
+            "size": "37.5"
+          }
+        },
+        {
+          "id_product": "57627",
+          "name_product": "Кросівки 1012C013-020*AW27 ASICS (ж)",
+          "sku": "1012C013-020*AW27",
+          "attributes": {
+            "color": "сір.",
+            "size": "38"
+          }
+        },
+        {
+          "id_product": "57627",
+          "name_product": "Кросівки 1012C013-020*AW27 ASICS (ж)",
+          "sku": "1012C013-020*AW27",
+          "attributes": {
+            "color": "сір.",
+            "size": "39"
+          }
+        },
+        {
+          "id_product": "57627",
+          "name_product": "Кросівки 1012C013-020*AW27 ASICS (ж)",
+          "sku": "1012C013-020*AW27",
+          "attributes": {
+            "color": "сір.",
+            "size": "39.5"
+          }
+        },
+        {
+          "id_product": "57627",
+          "name_product": "Кросівки 1012C013-020*AW27 ASICS (ж)",
+          "sku": "1012C013-020*AW27",
+          "attributes": {
+            "color": "сір.",
+            "size": "40"
+          }
+        },
+        {
+          "id_product": "57636",
+          "name_product": "Футболка 2031F333-402*AW27 ASICS (ч)",
+          "sku": "2031F333-402*AW27 ",
+          "attributes": {
+            "color": "син",
+            "size": "L"
+          }
+        },
+        {
+          "id_product": "57636",
+          "name_product": "Футболка 2031F333-402*AW27 ASICS (ч)",
+          "sku": "2031F333-402*AW27 ",
+          "attributes": {
+            "color": "син",
+            "size": "M"
+          }
+        },
+        {
+          "id_product": "57636",
+          "name_product": "Футболка 2031F333-402*AW27 ASICS (ч)",
+          "sku": "2031F333-402*AW27 ",
+          "attributes": {
+            "color": "син",
+            "size": "S"
+          }
+        },
+        {
+          "id_product": "57636",
+          "name_product": "Футболка 2031F333-402*AW27 ASICS (ч)",
+          "sku": "2031F333-402*AW27 ",
+          "attributes": {
+            "color": "син",
+            "size": "XL"
+          }
+        },
+        {
+          "id_product": "57636",
+          "name_product": "Футболка 2031F333-402*AW27 ASICS (ч)",
+          "sku": "2031F333-402*AW27 ",
+          "attributes": {
+            "color": "син",
+            "size": "XXL"
+          }
+        }
+      ]
+    }
+  }
+}
