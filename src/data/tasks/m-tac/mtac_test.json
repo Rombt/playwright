@@ -1,0 +1,104 @@
+{
+  "generated_at": "2026-02-05_13-18",
+  "task": {
+    "214": {
+      "brand_id": "214",
+      "brand_name": "M-TAC",
+      "metadata": {
+        "target_website": "https://www.mtac.ua/search?query={{sku_prod}}"
+      },
+      "products": [
+        {
+          "id_product": "57715",
+          "name_product": "Ніж складаний Type 35 60141002 M-TAC",
+          "sku": "60141002",
+          "attributes": {
+            "color": "чорн.",
+            "size": "O/S"
+          }
+        },
+        {
+          "id_product": "57716",
+          "name_product": "Ніж складаний Type 35 60141111 M-TAC",
+          "sku": "60141111",
+          "attributes": {
+            "color": "олива",
+            "size": "O/S"
+          }
+        },
+        {
+          "id_product": "57717",
+          "name_product": "Ніж складаний Type 35 60141211 M-TAC",
+          "sku": "60141211",
+          "attributes": {
+            "color": "чорн.",
+            "size": "O/S"
+          }
+        },
+        {
+          "id_product": "57718",
+          "name_product": "Ніж складаний Type 35 60141511 M-TAC",
+          "sku": "60141511",
+          "attributes": {
+            "color": "пісочн.",
+            "size": "O/S"
+          }
+        },
+        {
+          "id_product": "57750",
+          "name_product": "Балаклава-ніндзя Basic fl RS 40417002 M-TAC",
+          "sku": "40417002",
+          "attributes": {
+            "color": "чорн.",
+            "size": "O/S"
+          }
+        },
+        {
+          "id_product": "57751",
+          "name_product": "Балаклава-ніндзя Basic fl RS 40417003 M-TAC",
+          "sku": "40417003",
+          "attributes": {
+            "color": "Tan",
+            "size": "O/S"
+          }
+        },
+        {
+          "id_product": "57752",
+          "name_product": "Балаклава-ніндзя Basic fl RS 40417048 M-TAC",
+          "sku": "40417048",
+          "attributes": {
+            "color": "т.олива",
+            "size": "O/S"
+          }
+        },
+        {
+          "id_product": "57753",
+          "name_product": "Шарф-труба Merino Wool HLI-MWB-BK M-TAC",
+          "sku": "HLI-MWB-BK",
+          "attributes": {
+            "color": "чорн.",
+            "size": "O/S"
+          }
+        },
+        {
+          "id_product": "57754",
+          "name_product": "Шарф-труба Merino Wool HLI-MWB-CO M-TAC",
+          "sku": "HLI-MWB-CO",
+          "attributes": {
+            "color": "койот",
+            "size": "O/S"
+          }
+        },
+        {
+          "id_product": "57755",
+          "name_product": "Шарф-труба Merino Wool HLI-MWB-OD M-TAC",
+          "sku": "HLI-MWB-OD",
+          "attributes": {
+            "color": "олива",
+            "size": "O/S"
+          }
+        }
+      ]
+    }
+  }
+}

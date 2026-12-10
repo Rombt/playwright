@@ -22,7 +22,7 @@ import { RagnarokProcessor } from './processors/RagnarokProcessor';
 export class HtmlProcessorFactory implements IHtmlProcessorFactory {
   private processors: Record<string, new () => IBaseHtmlProcessor> = {
     // 'm-tac': MTacProcessor,  //todo придумать как обрабатывать один бренд разными процессами
-    'm-tac': MilitaristProcessor,
+    // 'm-tac': MilitaristProcessor,
     ganzo: GanzoProcessor,
     camotec: CamotecProcessor,
     kiborg: KiborgProcessor,

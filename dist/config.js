@@ -23,7 +23,7 @@ exports.config = {
         },
     },
     data: {
-        resultsFolder: 'results/asics/asics_test',
+        // resultsFolder: 'results/asics/asics_test',
         // resultsFolder: 'results/ganzo/ganzo_prod',
         // resultsFolder: 'results/kelme/kelme_test',
         // resultsFolder: 'results/ragnarok/ragnarok_test',
@@ -43,7 +43,7 @@ exports.config = {
         // resultsFolder: 'results/jack_wolfskin/jack_wolfskin_prod',
         // resultsFolder: 'results/joma/joma_test',
         // resultsFolder: 'results/fenix/fenix_test',
-        // resultsFolder: 'results/m-tac/militarist_12.08.26',
+        resultsFolder: 'results/m-tac/mtac_ua_test_1',
         // resultsFolder: 'results/adidas/adidas_prod_15.10.26',
         // resultsFolder: 'results/everlast/everlast_test',
         // resultsFolder: 'results/puma/puma_01.10.26_1',
@@ -51,7 +51,7 @@ exports.config = {
         // resultsFolder: 'results/under_armour/under_armour_prod_21.10.26',
         // resultsFolder: 'results/salomon/salomon_test',
         // resultsFolder: 'results/nike/nike_prod_2',
-        taskPath: 'src/data/tasks/asics/asics_test.json',
+        // taskPath: 'src/data/tasks/asics/asics_test.json',
         // taskPath: 'src/data/tasks/jack_wolfskin/jack_wolfskin_prod.json',
         // taskPath: 'src/data/tasks/kelme/kelme_test.json',
         // taskPath: 'src/data/tasks/ragnarok/ragnarok_test.json',
@@ -71,7 +71,8 @@ exports.config = {
         // taskPath: 'src/data/tasks/kiborg/kiborg_test.json',
         // taskPath: 'src/data/tasks/srm/srm_test.json',
         // taskPath: 'src/data/tasks/joma/joma_test.json',
-        // taskPath: 'src/data/tasks/m-tac/m-tac_prod.json',
+        // taskPath: 'src/data/tasks/m-tac/mtac_test_short.json',
+        taskPath: 'src/data/tasks/m-tac/mtac_test.json',
         // taskPath: 'src/data/tasks/camotec/camotec_test.json',
         // taskPath: 'src/data/tasks/everlast/everlast_test.json',
         // taskPath: 'src/data/tasks/skechers/skechers.json',
@@ -95,7 +96,7 @@ exports.config = {
     browser: {
         fingerprintFile: './fingerprint.config.json',
         mode: 'fake',
-        // downloadImages: false, // если false картинки не будут скачиваться. Нужно для отладки текстовых процессоров по дефолту true
+        downloadImages: true, // если false картинки не будут скачиваться. Нужно для отладки текстовых процессоров по дефолту true
     },
     //
     logger: {

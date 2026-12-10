@@ -2,7 +2,6 @@
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.HtmlProcessorFactory = void 0;
 const DefaultProcessor_1 = require("./processors/DefaultProcessor");
-const MilitaristProcessor_1 = require("./processors/MilitaristProcessor");
 const GanzoProcessor_1 = require("./processors/GanzoProcessor");
 const CamotecProcessor_1 = require("./processors/CamotecProcessor");
 const KiborgProcessor_1 = require("./processors/KiborgProcessor");
@@ -17,7 +16,7 @@ const RagnarokProcessor_1 = require("./processors/RagnarokProcessor");
 class HtmlProcessorFactory {
     processors = {
         // 'm-tac': MTacProcessor,  //todo придумать как обрабатывать один бренд разными процессами
-        'm-tac': MilitaristProcessor_1.MilitaristProcessor,
+        // 'm-tac': MilitaristProcessor,
         ganzo: GanzoProcessor_1.GanzoProcessor,
         camotec: CamotecProcessor_1.CamotecProcessor,
         kiborg: KiborgProcessor_1.KiborgProcessor,
